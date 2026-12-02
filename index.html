@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>そーチャ</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #171923;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      padding: 20px;
+      background: #222432;
+      border-bottom: 1px solid #393b4d;
+      text-align: center;
+    }
+    h1 { margin: 0; color: #c4b5fd; }
+    main {
+      max-width: 700px;
+      margin: auto;
+      padding: 20px;
+    }
+    #messages {
+      height: 55vh;
+      overflow-y: auto;
+      background: #222432;
+      border-radius: 12px;
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+    .message {
+      background: #303346;
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    .name {
+      color: #c4b5fd;
+      font-size: 13px;
+      margin-bottom: 5px;
+    }
+    input, button {
+      border: 0;
+      border-radius: 8px;
+      padding: 13px;
+      font-size: 15px;
+    }
+    input {
+      background: #303346;
+      color: white;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    button {
+      background: #8b7cf6;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    #send { width: 100%; }
+    #status {
+      color: #aaa;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>そーチャ</h1>
+    <p>匿名チャットルーム</p>
+  </header>
+
+  <main>
+    <div id="status">チャットの準備中...</div>
+    <div id="messages"></div>
+
+    <input id="nickname" maxlength="20"
+      placeholder="あなたの名前（匿名OK）">
+
+    <input id="message" maxlength="500"
+      placeholder="メッセージを入力...">
+
+    <button id="send">送信</button>
+  </main>
+
+  <script>
+    // 次のステップでチャット機能を接続するよ
+    document.getElementById("status").textContent =
+      "チャットの接続設定が必要です";
+  </script>
+</body>
+</html>
